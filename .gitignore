@@ -1,0 +1,20 @@
+# Word 打开文档时生成的锁文件
+~$*
+
+# Keil / MDK 编译产物
+Objects/
+Listings/
+DebugConfig/
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.lnp
+*.dep
+
+# 编辑器与 Quartus 备份
+*.bak
+
+# 工程打包副本（内容与目录重复，需要时用 git add -f 单独添加）
+*.zip
